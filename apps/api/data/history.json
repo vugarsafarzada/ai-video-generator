@@ -1,0 +1,401 @@
+[
+  {
+    "id": "412ffe38-211d-42b1-a15a-abc731fe3e5c",
+    "createdAt": "2026-02-08T13:03:23.570603+00:00",
+    "updatedAt": "2026-02-08T13:03:24.233544+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/412ffe38-211d-42b1-a15a-abc731fe3e5c",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/412ffe38-211d-42b1-a15a-abc731fe3e5c/result.mp4",
+    "error": "RuntimeError: Your modelscope-t2v folder uses ModelScope (.pth) format. Install modelscope: pip install modelscope",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "32efeb63-0a25-4c8e-b300-65fa6db6c496",
+    "createdAt": "2026-02-08T13:05:54.196431+00:00",
+    "updatedAt": "2026-02-08T13:05:54.307088+00:00",
+    "status": "succeeded",
+    "mode": "text-to-video",
+    "modelKey": "mock-basic",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/32efeb63-0a25-4c8e-b300-65fa6db6c496",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/32efeb63-0a25-4c8e-b300-65fa6db6c496/result.mp4",
+    "error": null,
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "4bd9d9fb-5fde-403d-bafe-fd5a3ba75f86",
+    "createdAt": "2026-02-08T13:06:05.522618+00:00",
+    "updatedAt": "2026-02-08T13:06:06.096089+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/4bd9d9fb-5fde-403d-bafe-fd5a3ba75f86",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/4bd9d9fb-5fde-403d-bafe-fd5a3ba75f86/result.mp4",
+    "error": "RuntimeError: Your modelscope-t2v folder uses ModelScope (.pth) format. Install modelscope: pip install modelscope",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "5a4158ca-1557-4c06-862b-da6b88460210",
+    "createdAt": "2026-02-08T13:16:34.571333+00:00",
+    "updatedAt": "2026-02-08T13:16:36.476009+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": null,
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/5a4158ca-1557-4c06-862b-da6b88460210",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/5a4158ca-1557-4c06-862b-da6b88460210/result.mp4",
+    "error": "ModuleNotFoundError: No module named 'simplejson'",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "5ddb1c0d-3de7-43b9-b2c0-7898894d9613",
+    "createdAt": "2026-02-08T13:18:46.534582+00:00",
+    "updatedAt": "2026-02-08T13:18:48.881405+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": null,
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/5ddb1c0d-3de7-43b9-b2c0-7898894d9613",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/5ddb1c0d-3de7-43b9-b2c0-7898894d9613/result.mp4",
+    "error": "ModuleNotFoundError: No module named 'sortedcontainers'",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "fbdfac0a-efb6-4232-9093-d8e39a1e5243",
+    "createdAt": "2026-02-08T13:21:08.670002+00:00",
+    "updatedAt": "2026-02-08T13:21:10.637886+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/fbdfac0a-efb6-4232-9093-d8e39a1e5243",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/fbdfac0a-efb6-4232-9093-d8e39a1e5243/result.mp4",
+    "error": "ImportError: \nmodelscope.pipelines.multi_modal.text_to_video_synthesis_pipeline requires the einops library but it was not found in your environment. You can install it with pip:\n`pip install einops`\n\nmodelscope.pipelines.multi_modal.text_to_video_synthesis_pipeline requires the opencv library but it was not found in your environment. You can install it with pip:\n`pip install opencv-python`\n\nmodelscope.pipelines.multi_modal.text_to_video_synthesis_pipeline requires the torchvision library but it was not found in your environment. You can install it with pip:\n`pip install torchvision`\n",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "151c5e8e-c661-4edb-9cab-700e89a78d5d",
+    "createdAt": "2026-02-08T13:23:31.925527+00:00",
+    "updatedAt": "2026-02-08T13:23:32.029957+00:00",
+    "status": "succeeded",
+    "mode": "text-to-video",
+    "modelKey": "mock-basic",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/151c5e8e-c661-4edb-9cab-700e89a78d5d",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/151c5e8e-c661-4edb-9cab-700e89a78d5d/result.mp4",
+    "error": null,
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "aa032954-24d2-4fa1-9e84-35458db55393",
+    "createdAt": "2026-02-08T13:23:38.148371+00:00",
+    "updatedAt": "2026-02-08T13:23:40.204713+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/aa032954-24d2-4fa1-9e84-35458db55393",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/aa032954-24d2-4fa1-9e84-35458db55393/result.mp4",
+    "error": "ImportError: TextToVideoSynthesisPipeline: \nmodelscope.models.multi_modal.video_synthesis.text_to_video_synthesis_model requires the fasttext library but it was not found in your environment.\nYou can install it with pip on linux or mac:\n`pip install open_clip_torch`\nOr you can checkout the instructions on the\ninstallation page: https://github.com/mlfoundations/open_clip and follow the ones that match your environment.\n",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "43884a66-5717-401c-b4af-853fe2b42429",
+    "createdAt": "2026-02-08T13:27:35.208387+00:00",
+    "updatedAt": "2026-02-08T13:27:35.335604+00:00",
+    "status": "succeeded",
+    "mode": "text-to-video",
+    "modelKey": "mock-basic",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/43884a66-5717-401c-b4af-853fe2b42429",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/43884a66-5717-401c-b4af-853fe2b42429/result.mp4",
+    "error": null,
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "aa73accd-5f30-4ba2-a06a-5b5e4e809d88",
+    "createdAt": "2026-02-08T13:27:44.146118+00:00",
+    "updatedAt": "2026-02-08T13:27:49.412036+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/aa73accd-5f30-4ba2-a06a-5b5e4e809d88",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/aa73accd-5f30-4ba2-a06a-5b5e4e809d88/result.mp4",
+    "error": "RuntimeError: TextToVideoSynthesisPipeline: TextToVideoSynthesis: Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "7a2cada4-6ede-4175-a7cb-030c6b753a31",
+    "createdAt": "2026-02-08T13:28:34.206131+00:00",
+    "updatedAt": "2026-02-08T13:28:36.452604+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/7a2cada4-6ede-4175-a7cb-030c6b753a31",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/7a2cada4-6ede-4175-a7cb-030c6b753a31/result.mp4",
+    "error": "RuntimeError: TextToVideoSynthesisPipeline: TextToVideoSynthesis: Attempting to deserialize object on a CUDA device but torch.cuda.is_available() is False. If you are running on a CPU-only machine, please use torch.load with map_location=torch.device('cpu') to map your storages to the CPU.",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "27376f31-0092-40a7-b305-8ba7b9f3b772",
+    "createdAt": "2026-02-08T13:30:07.979796+00:00",
+    "updatedAt": "2026-02-08T13:30:21.666845+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/27376f31-0092-40a7-b305-8ba7b9f3b772",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/27376f31-0092-40a7-b305-8ba7b9f3b772/result.mp4",
+    "error": "UnpicklingError: TextToVideoSynthesisPipeline: TextToVideoSynthesis: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps only if you trust the source of the checkpoint\u001b[0m. \n\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n\tWeightsUnpickler error: Unsupported global: GLOBAL pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint was not an allowed global by default. Please use `torch.serialization.add_safe_globals([pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint])` or the `torch.serialization.safe_globals([pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint])` context manager to allowlist this global if you trust this class/function.\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "be9927f7-c87b-4b85-9ca5-0a1f78fbfafd",
+    "createdAt": "2026-02-08T13:33:24.473238+00:00",
+    "updatedAt": "2026-02-08T13:33:24.615437+00:00",
+    "status": "succeeded",
+    "mode": "text-to-video",
+    "modelKey": "mock-basic",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/be9927f7-c87b-4b85-9ca5-0a1f78fbfafd",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/be9927f7-c87b-4b85-9ca5-0a1f78fbfafd/result.mp4",
+    "error": null,
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "b273c892-52ae-4163-96a0-b7c5e6d37d0e",
+    "createdAt": "2026-02-08T13:33:32.925680+00:00",
+    "updatedAt": "2026-02-08T13:33:45.922349+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/b273c892-52ae-4163-96a0-b7c5e6d37d0e",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/b273c892-52ae-4163-96a0-b7c5e6d37d0e/result.mp4",
+    "error": "ModuleNotFoundError: TextToVideoSynthesisPipeline: TextToVideoSynthesis: No module named 'pytorch_lightning'",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "9d61190e-f085-4f5e-95a4-d70d98656f1d",
+    "createdAt": "2026-02-08T13:40:45.487278+00:00",
+    "updatedAt": "2026-02-08T13:41:04.503518+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/9d61190e-f085-4f5e-95a4-d70d98656f1d",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/9d61190e-f085-4f5e-95a4-d70d98656f1d/result.mp4",
+    "error": "AssertionError: Torch not compiled with CUDA enabled",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "b9ff0ae0-0347-4947-8f77-2ea195a35e6e",
+    "createdAt": "2026-02-08T13:44:30.431410+00:00",
+    "updatedAt": "2026-02-08T13:44:56.698498+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/b9ff0ae0-0347-4947-8f77-2ea195a35e6e",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/b9ff0ae0-0347-4947-8f77-2ea195a35e6e/result.mp4",
+    "error": "AssertionError: Torch not compiled with CUDA enabled",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "f1c99f6f-1564-4bfb-92ba-be8ee6f4fa3f",
+    "createdAt": "2026-02-08T13:55:47.501982+00:00",
+    "updatedAt": "2026-02-08T13:56:07.895237+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/f1c99f6f-1564-4bfb-92ba-be8ee6f4fa3f",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/f1c99f6f-1564-4bfb-92ba-be8ee6f4fa3f/result.mp4",
+    "error": "RuntimeError: The shape of the 2D attn_mask is torch.Size([77, 77]), but should be (1, 1).",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "e709987a-21eb-4586-ab12-44cce7af3868",
+    "createdAt": "2026-02-08T14:01:09.958163+00:00",
+    "updatedAt": "2026-02-08T14:25:52.247477+00:00",
+    "status": "failed",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/e709987a-21eb-4586-ab12-44cce7af3868",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/e709987a-21eb-4586-ab12-44cce7af3868/result.mp4",
+    "error": "ImportError: PyAV is not installed, and is necessary for the video operations in torchvision.\nSee https://github.com/mikeboers/PyAV#installation for instructions on how to\ninstall PyAV on your system.\n",
+    "meta": {
+      "inputImagePath": null
+    }
+  },
+  {
+    "id": "7e8477eb-7aba-4381-b2bd-63ea056c5fac",
+    "createdAt": "2026-02-08T14:33:36.124608+00:00",
+    "updatedAt": "2026-02-08T14:58:45.754607+00:00",
+    "status": "succeeded",
+    "mode": "text-to-video",
+    "modelKey": "modelscope-t2v",
+    "prompt": "A cinematic drone shot of Istanbul Bosphorus at sunset, smooth camera movement, realistic water reflections, high detail",
+    "negativePrompt": "blurry, low quality, flicker, jitter, distorted objects, text, watermark, logo",
+    "seed": 42,
+    "durationSec": 2,
+    "fps": 8,
+    "width": 256,
+    "height": 256,
+    "outputDir": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/7e8477eb-7aba-4381-b2bd-63ea056c5fac",
+    "outputVideoPath": "/Users/vugarsafarzada/Developer/MyProjects/ai-video-generator/outputs/7e8477eb-7aba-4381-b2bd-63ea056c5fac/result.mp4",
+    "error": null,
+    "meta": {
+      "inputImagePath": null
+    }
+  }
+]

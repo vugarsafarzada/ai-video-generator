@@ -1,0 +1,11 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "../../.venv/bin/python run.py",
+    "test": "../../.venv/bin/python -m pytest",
+    "lint": "../../.venv/bin/python -m ruff check src tests",
+    "format": "../../.venv/bin/python -m ruff format src tests"
+  }
+}

@@ -1,0 +1,26 @@
+access.txt
+node_modules
+.pnpm-store
+.DS_Store
+.env
+.env.local
+
+# Python
+.venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+*.pyc
+
+# App outputs
+outputs/*
+!outputs/.gitkeep
+models/*
+!models/.gitkeep
+
+# Frontend
+apps/web/dist
+
+# Backend runtime
+apps/api/data/*.lock
